@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Dec 11 21:40:50 2026
+Quartus II 64-Bit Version : 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+Revision Name : gcdlcm_main
+Top-level Entity Name : gcdlcm_main
+Family : Cyclone II
+Device : EP2C20F484C7
+Timing Models : Final
+Total logic elements : 1,917 / 18,752 ( 10 % )
+    Total combinational functions : 1,857 / 18,752 ( 10 % )
+    Dedicated logic registers : 653 / 18,752 ( 3 % )
+Total registers : 653
+Total pins : 13 / 315 ( 4 % )
+Total virtual pins : 0
+Total memory bits : 0 / 239,616 ( 0 % )
+Embedded Multiplier 9-bit elements : 8 / 52 ( 15 % )
+Total PLLs : 0 / 4 ( 0 % )
