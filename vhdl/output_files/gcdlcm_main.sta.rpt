@@ -1,0 +1,1196 @@
+TimeQuest Timing Analyzer report for gcdlcm_main
+Fri Dec 18 19:01:23 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. SDC File List
+  5. Clocks
+  6. Slow Model Fmax Summary
+  7. Slow Model Setup Summary
+  8. Slow Model Hold Summary
+  9. Slow Model Recovery Summary
+ 10. Slow Model Removal Summary
+ 11. Slow Model Minimum Pulse Width Summary
+ 12. Slow Model Setup: 'CLOCK'
+ 13. Slow Model Hold: 'CLOCK'
+ 14. Slow Model Minimum Pulse Width: 'CLOCK'
+ 15. Setup Times
+ 16. Hold Times
+ 17. Clock to Output Times
+ 18. Minimum Clock to Output Times
+ 19. Propagation Delay
+ 20. Minimum Propagation Delay
+ 21. Fast Model Setup Summary
+ 22. Fast Model Hold Summary
+ 23. Fast Model Recovery Summary
+ 24. Fast Model Removal Summary
+ 25. Fast Model Minimum Pulse Width Summary
+ 26. Fast Model Setup: 'CLOCK'
+ 27. Fast Model Hold: 'CLOCK'
+ 28. Fast Model Minimum Pulse Width: 'CLOCK'
+ 29. Setup Times
+ 30. Hold Times
+ 31. Clock to Output Times
+ 32. Minimum Clock to Output Times
+ 33. Propagation Delay
+ 34. Minimum Propagation Delay
+ 35. Multicorner Timing Analysis Summary
+ 36. Setup Times
+ 37. Hold Times
+ 38. Clock to Output Times
+ 39. Minimum Clock to Output Times
+ 40. Progagation Delay
+ 41. Minimum Progagation Delay
+ 42. Setup Transfers
+ 43. Hold Transfers
+ 44. Report TCCS
+ 45. Report RSKM
+ 46. Unconstrained Paths
+ 47. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; gcdlcm_main                                                       ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C20F484C7                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 12     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++-----------------------------------------------------+
+; SDC File List                                       ;
++-----------------+--------+--------------------------+
+; SDC File Path   ; Status ; Read at                  ;
++-----------------+--------+--------------------------+
+; gcdlcm_main.sdc ; OK     ; Fri Dec 18 19:01:23 2026 ;
++-----------------+--------+--------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                            ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-----------+
+; Clock Name ; Type ; Period ; Frequency ; Rise  ; Fall   ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets   ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-----------+
+; CLOCK      ; Base ; 20.000 ; 50.0 MHz  ; 0.000 ; 10.000 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLOCK } ;
++------------+------+--------+-----------+-------+--------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+-----------+
+
+
++-------------------------------------------------+
+; Slow Model Fmax Summary                         ;
++-----------+-----------------+------------+------+
+; Fmax      ; Restricted Fmax ; Clock Name ; Note ;
++-----------+-----------------+------------+------+
+; 60.22 MHz ; 60.22 MHz       ; CLOCK      ;      ;
++-----------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++-------------------------------+
+; Slow Model Setup Summary      ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLOCK ; 3.394 ; 0.000         ;
++-------+-------+---------------+
+
+
++-------------------------------+
+; Slow Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLOCK ; 0.445 ; 0.000         ;
++-------+-------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++-------+-------+------------------------+
+; Clock ; Slack ; End Point TNS          ;
++-------+-------+------------------------+
+; CLOCK ; 8.889 ; 0.000                  ;
++-------+-------+------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'CLOCK'                                                                                                                                                                                                               ;
++-------+-------------------------------------------------------------------------------------------------+---------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                       ; To Node                                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------------------------------------------------------------------+---------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 3.394 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.645     ;
+; 3.443 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.597     ;
+; 3.552 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.494     ;
+; 3.568 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.478     ;
+; 3.572 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.474     ;
+; 3.582 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.464     ;
+; 3.584 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.453     ;
+; 3.585 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.461     ;
+; 3.587 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.459     ;
+; 3.587 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.459     ;
+; 3.593 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.446     ;
+; 3.601 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.436     ;
+; 3.601 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.446     ;
+; 3.617 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.430     ;
+; 3.621 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.426     ;
+; 3.631 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.416     ;
+; 3.634 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.413     ;
+; 3.636 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.403     ;
+; 3.636 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.411     ;
+; 3.636 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.411     ;
+; 3.642 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.398     ;
+; 3.668 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.371     ;
+; 3.670 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.369     ;
+; 3.673 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.366     ;
+; 3.674 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.365     ;
+; 3.684 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 16.355     ;
+; 3.685 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.355     ;
+; 3.717 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.323     ;
+; 3.719 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.321     ;
+; 3.722 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.318     ;
+; 3.723 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.317     ;
+; 3.724 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.313     ;
+; 3.733 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 16.307     ;
+; 3.742 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.302     ;
+; 3.758 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.286     ;
+; 3.759 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.285     ;
+; 3.762 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.282     ;
+; 3.772 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.272     ;
+; 3.775 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.269     ;
+; 3.775 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.269     ;
+; 3.777 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.267     ;
+; 3.777 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.267     ;
+; 3.779 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.265     ;
+; 3.783 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.254     ;
+; 3.789 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.255     ;
+; 3.792 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.252     ;
+; 3.794 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.250     ;
+; 3.794 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.250     ;
+; 3.800 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.237     ;
+; 3.826 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.211     ;
+; 3.843 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.194     ;
+; 3.858 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.179     ;
+; 3.860 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.177     ;
+; 3.863 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.174     ;
+; 3.864 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.173     ;
+; 3.874 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.163     ;
+; 3.875 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.162     ;
+; 3.877 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.160     ;
+; 3.880 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.157     ;
+; 3.881 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.156     ;
+; 3.882 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.162     ;
+; 3.891 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.146     ;
+; 3.898 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.146     ;
+; 3.902 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.142     ;
+; 3.912 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.132     ;
+; 3.915 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.129     ;
+; 3.917 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.127     ;
+; 3.917 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 16.127     ;
+; 3.923 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.118     ;
+; 3.923 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.114     ;
+; 3.926 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.115     ;
+; 3.926 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.115     ;
+; 3.927 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[1]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.114     ;
+; 3.927 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[3]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.114     ;
+; 3.929 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.112     ;
+; 3.930 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.111     ;
+; 3.933 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[5]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.108     ;
+; 3.934 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.003      ; 16.107     ;
+; 3.946 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[5]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.099     ;
+; 3.955 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.090     ;
+; 3.957 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[3]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.088     ;
+; 3.962 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[1]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.083     ;
+; 3.962 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.083     ;
+; 3.963 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[0]                     ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.005      ; 16.080     ;
+; 3.964 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.081     ;
+; 3.966 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.079     ;
+; 3.966 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.071     ;
+; 3.972 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.070     ;
+; 3.975 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 16.070     ;
+; 3.975 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.067     ;
+; 3.975 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.067     ;
+; 3.976 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[1]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.066     ;
+; 3.976 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[3]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.066     ;
+; 3.978 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.064     ;
+; 3.979 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.063     ;
+; 3.982 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[5]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.060     ;
+; 3.983 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 16.059     ;
+; 3.991 ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47] ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 16.056     ;
+; 3.995 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[5]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45] ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 16.051     ;
+; 3.998 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44] ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 16.039     ;
++-------+-------------------------------------------------------------------------------------------------+---------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'CLOCK'                                                                                                                                                                                                                                                        ;
++-------+-------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                       ; To Node                                                                                         ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[0]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[0]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[1]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[1]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[2]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[2]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[3]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[3]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_INDEX[0]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[0]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_INDEX[1]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[1]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_INDEX[2]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[2]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|r_INDEX[3]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[3]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|s_STOP_BIT_WAIT                                                          ; gcdlcm_uart_tx:uart_tx|s_STOP_BIT_WAIT                                                          ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|s_TRANSMITTING_FLAG                                                      ; gcdlcm_uart_tx:uart_tx|s_TRANSMITTING_FLAG                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|o_BUSY                                                                   ; gcdlcm_uart_tx:uart_tx|o_BUSY                                                                   ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; tx_start_pending                                                                                ; tx_start_pending                                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|oversample_count[3]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[3]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|oversample_count[0]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[0]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|oversample_count[1]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[1]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|oversample_count[2]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[2]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|bit_index[1]                                                             ; gcdlcm_uart_rx:uart_rx|bit_index[1]                                                             ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|bit_index[0]                                                             ; gcdlcm_uart_rx:uart_rx|bit_index[0]                                                             ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; rx_count[0]                                                                                     ; rx_count[0]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; rx_count[1]                                                                                     ; rx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; rx_count[2]                                                                                     ; rx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.IDLE                                      ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.IDLE                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[3]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[3]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[5]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[5]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[7]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[7]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[2]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[2]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[6]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[6]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[0]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[0]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[4]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[4]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|data_buffer[1]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[1]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[0]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[0]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[1]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[2]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[2]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[3]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[3]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_2|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_2|fsm_storing_division:FSM|current_state               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[0]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[0]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[1]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[2]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[2]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[3]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[3]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_1|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_1|fsm_storing_division:FSM|current_state               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[0]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[0]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[1]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[2]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[2]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[3]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[3]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|storing_division:div_3|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_3|fsm_storing_division:FSM|current_state               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_2                                   ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_2                                   ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; tx_count[0]                                                                                     ; tx_count[0]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; tx_count[1]                                                                                     ; tx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; tx_count[2]                                                                                     ; tx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; state.IDLE_STATE                                                                                ; state.IDLE_STATE                                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_rx:uart_rx|receiving                                                                ; gcdlcm_uart_rx:uart_rx|receiving                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; state.RECEIVE_STATE                                                                             ; state.RECEIVE_STATE                                                                             ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; state.BUSY_STATE                                                                                ; state.BUSY_STATE                                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; state.TRANSMIT_STATE                                                                            ; state.TRANSMIT_STATE                                                                            ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.445 ; gcdlcm_uart_tx:uart_tx|o_TX_LINE                                                                ; gcdlcm_uart_tx:uart_tx|o_TX_LINE                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.731      ;
+; 0.617 ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[14]                                               ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[14]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.903      ;
+; 0.617 ; tx_data[7]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[8]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.903      ;
+; 0.617 ; tx_data[6]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[7]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.903      ;
+; 0.620 ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[18]                        ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[20]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.906      ;
+; 0.620 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[19]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[21]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.906      ;
+; 0.620 ; tx_data[4]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[5]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.906      ;
+; 0.620 ; tx_data[3]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[4]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.906      ;
+; 0.621 ; b[1]                                                                                            ; top_gcd_lcm:machine|register_16_bit:reg_B|reg[1]                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.907      ;
+; 0.622 ; tx_data[1]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[2]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.908      ;
+; 0.622 ; tx_data[2]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[3]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.908      ;
+; 0.625 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[22]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[24]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.911      ;
+; 0.625 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[28]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[30]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.911      ;
+; 0.625 ; top_gcd_lcm:machine|storing_division:div_2|register_32_bit:reg_A|reg[18]                        ; top_gcd_lcm:machine|storing_division:div_2|register_32_bit:reg_A|reg[20]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.911      ;
+; 0.626 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[17]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[19]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.912      ;
+; 0.627 ; b[0]                                                                                            ; top_gcd_lcm:machine|register_16_bit:reg_B|reg[0]                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.913      ;
+; 0.627 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[21]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[23]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.913      ;
+; 0.628 ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[6]                         ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[8]                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.914      ;
+; 0.628 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[1]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[2]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.914      ;
+; 0.629 ; b[11]                                                                                           ; top_gcd_lcm:machine|register_16_bit:reg_B|reg[11]                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.915      ;
+; 0.629 ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[1]                                                ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[1]                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.915      ;
+; 0.630 ; a[5]                                                                                            ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[5]                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.916      ;
+; 0.631 ; top_gcd_lcm:machine|gcd:GCD_2|two_way_counter_4_bit:counter|count_temp[3]                       ; top_gcd_lcm:machine|gcd:GCD_2|two_way_counter_4_bit:counter|count_temp[3]                       ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.917      ;
+; 0.631 ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[15]                                               ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[15]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.917      ;
+; 0.631 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.917      ;
+; 0.635 ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[7]                         ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.921      ;
+; 0.637 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[14]                        ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.923      ;
+; 0.641 ; tx_start_pending                                                                                ; tx_was_busy                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.927      ;
+; 0.645 ; tx_count[0]                                                                                     ; tx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.931      ;
+; 0.646 ; rx_count[0]                                                                                     ; rx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.932      ;
+; 0.647 ; start_top                                                                                       ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.IDLE                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.933      ;
+; 0.647 ; tx_count[0]                                                                                     ; tx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.933      ;
+; 0.650 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_1                                   ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.936      ;
+; 0.654 ; top_gcd_lcm:machine|gcd:GCD_1|two_way_counter_4_bit:counter|count_temp[3]                       ; top_gcd_lcm:machine|gcd:GCD_1|two_way_counter_4_bit:counter|count_temp[3]                       ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.940      ;
+; 0.660 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_2                                   ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.946      ;
+; 0.663 ; gcdlcm_uart_tx:uart_tx|s_STOP_BIT_WAIT                                                          ; gcdlcm_uart_tx:uart_tx|s_TRANSMITTING_FLAG                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.949      ;
+; 0.670 ; top_gcd_lcm:machine|gcd:GCD_3|two_way_counter_4_bit:counter|count_temp[2]                       ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[10]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.956      ;
+; 0.673 ; rx_count[2]                                                                                     ; rx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.959      ;
+; 0.674 ; top_gcd_lcm:machine|gcd:GCD_3|two_way_counter_4_bit:counter|count_temp[2]                       ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[2]                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.960      ;
+; 0.675 ; top_gcd_lcm:machine|gcd:GCD_3|two_way_counter_4_bit:counter|count_temp[2]                       ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[6]                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.961      ;
+; 0.682 ; rx_count[2]                                                                                     ; rx_count[0]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.968      ;
++-------+-------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'CLOCK'                                                                                ;
++-------+--------------+----------------+------------------+-------+------------+----------------------------------------+
+; Slack ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                 ;
++-------+--------------+----------------+------------------+-------+------------+----------------------------------------+
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[0]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[0]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[10]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[10]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[11]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[11]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[12]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[12]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[13]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[13]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[14]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[14]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[15]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[15]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[1]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[1]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[2]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[2]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[3]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[3]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[4]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[4]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[5]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[5]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[6]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[6]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[7]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[7]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[8]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[8]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; a[9]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; a[9]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[0]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[0]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[10]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[10]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[11]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[11]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[12]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[12]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[13]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[13]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[14]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[14]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[15]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[15]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[1]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[1]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[2]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[2]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[3]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[3]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[4]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[4]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[5]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[5]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[6]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[6]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[7]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[7]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[8]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[8]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; b[9]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; b[9]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[0]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[0]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[10]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[10]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[11]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[11]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[12]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[12]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[13]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[13]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[14]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[14]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[15]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[15]                                  ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[1]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[1]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[2]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[2]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[3]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[3]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[4]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[4]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[5]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[5]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[6]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[6]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[7]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[7]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[8]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[8]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; c[9]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; c[9]                                   ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[10] ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[10] ;
+; 8.889 ; 10.000       ; 1.111          ; High Pulse Width ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[12] ;
+; 8.889 ; 10.000       ; 1.111          ; Low Pulse Width  ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[12] ;
++-------+--------------+----------------+------------------+-------+------------+----------------------------------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; BAUD_SEL[*]  ; CLOCK      ; 3.212 ; 3.212 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[0] ; CLOCK      ; 2.377 ; 2.377 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[1] ; CLOCK      ; 3.212 ; 3.212 ; Rise       ; CLOCK           ;
+; RESET        ; CLOCK      ; 9.205 ; 9.205 ; Rise       ; CLOCK           ;
+; RX           ; CLOCK      ; 4.591 ; 4.591 ; Rise       ; CLOCK           ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; BAUD_SEL[*]  ; CLOCK      ; -0.060 ; -0.060 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[0] ; CLOCK      ; -0.060 ; -0.060 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[1] ; CLOCK      ; -0.679 ; -0.679 ; Rise       ; CLOCK           ;
+; RESET        ; CLOCK      ; -4.438 ; -4.438 ; Rise       ; CLOCK           ;
+; RX           ; CLOCK      ; -4.343 ; -4.343 ; Rise       ; CLOCK           ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; CLK_OUT   ; CLOCK      ; 6.380  ; 6.380  ; Rise       ; CLOCK           ;
+; IDLE      ; CLOCK      ; 8.867  ; 8.867  ; Rise       ; CLOCK           ;
+; RX_BUSY   ; CLOCK      ; 8.541  ; 8.541  ; Rise       ; CLOCK           ;
+; TOP_BUSY  ; CLOCK      ; 10.230 ; 10.230 ; Rise       ; CLOCK           ;
+; TX        ; CLOCK      ; 8.585  ; 8.585  ; Rise       ; CLOCK           ;
+; TX_BUSY   ; CLOCK      ; 8.201  ; 8.201  ; Rise       ; CLOCK           ;
+; CLK_OUT   ; CLOCK      ; 6.380  ; 6.380  ; Fall       ; CLOCK           ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; CLK_OUT   ; CLOCK      ; 6.380  ; 6.380  ; Rise       ; CLOCK           ;
+; IDLE      ; CLOCK      ; 8.867  ; 8.867  ; Rise       ; CLOCK           ;
+; RX_BUSY   ; CLOCK      ; 8.541  ; 8.541  ; Rise       ; CLOCK           ;
+; TOP_BUSY  ; CLOCK      ; 10.081 ; 10.081 ; Rise       ; CLOCK           ;
+; TX        ; CLOCK      ; 8.585  ; 8.585  ; Rise       ; CLOCK           ;
+; TX_BUSY   ; CLOCK      ; 8.201  ; 8.201  ; Rise       ; CLOCK           ;
+; CLK_OUT   ; CLOCK      ; 6.380  ; 6.380  ; Fall       ; CLOCK           ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------+
+; Propagation Delay                                   ;
++-------------+-------------+-------+----+----+-------+
+; Input Port  ; Output Port ; RR    ; RF ; FR ; FF    ;
++-------------+-------------+-------+----+----+-------+
+; BAUD_SEL[0] ; SEL_OUT[0]  ; 6.375 ;    ;    ; 6.375 ;
+; BAUD_SEL[1] ; SEL_OUT[1]  ; 6.363 ;    ;    ; 6.363 ;
++-------------+-------------+-------+----+----+-------+
+
+
++-----------------------------------------------------+
+; Minimum Propagation Delay                           ;
++-------------+-------------+-------+----+----+-------+
+; Input Port  ; Output Port ; RR    ; RF ; FR ; FF    ;
++-------------+-------------+-------+----+----+-------+
+; BAUD_SEL[0] ; SEL_OUT[0]  ; 6.375 ;    ;    ; 6.375 ;
+; BAUD_SEL[1] ; SEL_OUT[1]  ; 6.363 ;    ;    ; 6.363 ;
++-------------+-------------+-------+----+----+-------+
+
+
++--------------------------------+
+; Fast Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; CLOCK ; 15.506 ; 0.000         ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; CLOCK ; 0.215 ; 0.000         ;
++-------+-------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++-------+-------+------------------------+
+; Clock ; Slack ; End Point TNS          ;
++-------+-------+------------------------+
+; CLOCK ; 9.000 ; 0.000                  ;
++-------+-------+------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'CLOCK'                                                                                                                                                                                                                                                       ;
++--------+-------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                                                                                       ; To Node                                                                                        ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 15.506 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.527      ;
+; 15.529 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_B|shift_reg[0]                    ; CLOCK        ; CLOCK       ; 20.000       ; -0.016     ; 4.487      ;
+; 15.532 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_B|shift_reg[0]                    ; CLOCK        ; CLOCK       ; 20.000       ; -0.016     ; 4.484      ;
+; 15.558 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[6]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.480      ;
+; 15.561 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.473      ;
+; 15.562 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.471      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[17]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[18]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[19]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[20]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[21]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[22]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[23]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.564 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[24]                       ; CLOCK        ; CLOCK       ; 20.000       ; -0.003     ; 4.465      ;
+; 15.584 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[8]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.448      ;
+; 15.586 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[7]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.446      ;
+; 15.586 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.447      ;
+; 15.587 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[8]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.445      ;
+; 15.589 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[7]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.443      ;
+; 15.591 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.440      ;
+; 15.599 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[15]                        ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0] ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.435      ;
+; 15.603 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[3]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.005      ; 4.434      ;
+; 15.605 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.428      ;
+; 15.606 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.427      ;
+; 15.607 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.426      ;
+; 15.609 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[2]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 4.427      ;
+; 15.610 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.421      ;
+; 15.610 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.423      ;
+; 15.613 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.001      ; 4.420      ;
+; 15.617 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.417      ;
+; 15.620 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                    ; CLOCK        ; CLOCK       ; 20.000       ; -0.016     ; 4.396      ;
+; 15.621 ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.008      ; 4.419      ;
+; 15.623 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                    ; CLOCK        ; CLOCK       ; 20.000       ; -0.016     ; 4.393      ;
+; 15.628 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[10]                   ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.404      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[17]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[18]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[19]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[20]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[21]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[22]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[23]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[24]                       ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.403      ;
+; 15.631 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[10]                   ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.401      ;
+; 15.633 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[6]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.405      ;
+; 15.638 ; top_gcd_lcm:machine|storing_division:div_2|register_16_bit:reg_B|reg[13]                        ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0] ; CLOCK        ; CLOCK       ; 20.000       ; -0.002     ; 4.392      ;
+; 15.638 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[1]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[6]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.394      ;
+; 15.641 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[8]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.005      ; 4.396      ;
+; 15.641 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.393      ;
+; 15.647 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.384      ;
+; 15.655 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[6]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.376      ;
+; 15.660 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.374      ;
+; 15.661 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.373      ;
+; 15.662 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.372      ;
+; 15.665 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.369      ;
+; 15.666 ; top_gcd_lcm:machine|storing_division:div_3|register_16_bit:reg_B|reg[1]                         ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0] ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.373      ;
+; 15.666 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.365      ;
+; 15.667 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.372      ;
+; 15.668 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.002      ; 4.366      ;
+; 15.669 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.370      ;
+; 15.671 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.360      ;
+; 15.672 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[3]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[6]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.366      ;
+; 15.676 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[0]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.363      ;
+; 15.676 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.363      ;
+; 15.676 ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[45]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.009      ; 4.365      ;
+; 15.678 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[3]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.005      ; 4.359      ;
+; 15.683 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[9]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.349      ;
+; 15.683 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.356      ;
+; 15.683 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[1]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[3]                    ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.348      ;
+; 15.684 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[11] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.355      ;
+; 15.684 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.355      ;
+; 15.684 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[2]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.004      ; 4.352      ;
+; 15.685 ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.007      ; 4.354      ;
+; 15.686 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[9]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.346      ;
+; 15.687 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[10]                   ; CLOCK        ; CLOCK       ; 20.000       ; -0.002     ; 4.343      ;
+; 15.689 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[1]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[2]                    ; CLOCK        ; CLOCK       ; 20.000       ; -0.002     ; 4.341      ;
+; 15.690 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.341      ;
+; 15.690 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[2]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.341      ;
+; 15.691 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.340      ;
+; 15.692 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.339      ;
+; 15.693 ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[5]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.345      ;
+; 15.695 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.336      ;
+; 15.698 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.333      ;
+; 15.704 ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.334      ;
+; 15.706 ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[46]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.332      ;
+; 15.709 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[0]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[7]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.329      ;
+; 15.709 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[10] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.322      ;
+; 15.710 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.322      ;
+; 15.710 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[4]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.321      ;
+; 15.711 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[0]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.320      ;
+; 15.711 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[8]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[44]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.320      ;
+; 15.712 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[5]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.326      ;
+; 15.712 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.326      ;
+; 15.713 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.319      ;
+; 15.714 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[12] ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[41]                                        ; CLOCK        ; CLOCK       ; 20.000       ; -0.001     ; 4.317      ;
+; 15.716 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[9]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.322      ;
+; 15.716 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[2]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[8]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.005      ; 4.321      ;
+; 15.717 ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[4]                     ; top_gcd_lcm:machine|gcd:GCD_3|prl_Rshift_register_16_bit:reg_A|shift_reg[6]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.000      ; 4.315      ;
+; 15.717 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[3]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.321      ;
+; 15.717 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; top_gcd_lcm:machine|register_48_bit:reg_LCM_ABC|reg[47]                                        ; CLOCK        ; CLOCK       ; 20.000       ; 0.006      ; 4.321      ;
+; 15.717 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[3]                     ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[3]                    ; CLOCK        ; CLOCK       ; 20.000       ; 0.005      ; 4.320      ;
++--------+-------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'CLOCK'                                                                                                                                                                                                                                                        ;
++-------+-------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                                                                                       ; To Node                                                                                         ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[0]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[0]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[1]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[1]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[2]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[2]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[3]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[3]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_INDEX[0]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[0]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_INDEX[1]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[1]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_INDEX[2]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[2]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|r_INDEX[3]                                                               ; gcdlcm_uart_tx:uart_tx|r_INDEX[3]                                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|s_STOP_BIT_WAIT                                                          ; gcdlcm_uart_tx:uart_tx|s_STOP_BIT_WAIT                                                          ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|s_TRANSMITTING_FLAG                                                      ; gcdlcm_uart_tx:uart_tx|s_TRANSMITTING_FLAG                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|o_BUSY                                                                   ; gcdlcm_uart_tx:uart_tx|o_BUSY                                                                   ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; tx_start_pending                                                                                ; tx_start_pending                                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|oversample_count[3]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[3]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|oversample_count[0]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[0]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|oversample_count[1]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[1]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|oversample_count[2]                                                      ; gcdlcm_uart_rx:uart_rx|oversample_count[2]                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|bit_index[1]                                                             ; gcdlcm_uart_rx:uart_rx|bit_index[1]                                                             ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|bit_index[0]                                                             ; gcdlcm_uart_rx:uart_rx|bit_index[0]                                                             ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; rx_count[0]                                                                                     ; rx_count[0]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; rx_count[1]                                                                                     ; rx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; rx_count[2]                                                                                     ; rx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.IDLE                                      ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.IDLE                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[3]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[3]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[5]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[5]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[7]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[7]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[2]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[2]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[6]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[6]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[0]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[0]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[4]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[4]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|data_buffer[1]                                                           ; gcdlcm_uart_rx:uart_rx|data_buffer[1]                                                           ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_1|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_A|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; top_gcd_lcm:machine|gcd:GCD_2|prl_Rshift_register_16_bit:reg_B|shift_reg[14]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[0]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[0]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[1]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[2]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[2]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[3]                  ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[3]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_2|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_2|fsm_storing_division:FSM|current_state               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[0]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[0]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[1]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[2]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[2]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[3]                  ; top_gcd_lcm:machine|storing_division:div_1|counter_4_bit:counter|count_temp[3]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_1|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_1|fsm_storing_division:FSM|current_state               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[0]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[0]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[1]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[2]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[2]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[3]                  ; top_gcd_lcm:machine|storing_division:div_3|counter_4_bit:counter|count_temp[3]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|storing_division:div_3|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_3|fsm_storing_division:FSM|current_state               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_2                                   ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_2                                   ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; tx_count[0]                                                                                     ; tx_count[0]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; tx_count[1]                                                                                     ; tx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; tx_count[2]                                                                                     ; tx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; state.IDLE_STATE                                                                                ; state.IDLE_STATE                                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_rx:uart_rx|receiving                                                                ; gcdlcm_uart_rx:uart_rx|receiving                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; state.RECEIVE_STATE                                                                             ; state.RECEIVE_STATE                                                                             ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; state.BUSY_STATE                                                                                ; state.BUSY_STATE                                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; state.TRANSMIT_STATE                                                                            ; state.TRANSMIT_STATE                                                                            ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.215 ; gcdlcm_uart_tx:uart_tx|o_TX_LINE                                                                ; gcdlcm_uart_tx:uart_tx|o_TX_LINE                                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.367      ;
+; 0.238 ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[18]                        ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[20]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.390      ;
+; 0.238 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[19]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[21]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.390      ;
+; 0.239 ; b[1]                                                                                            ; top_gcd_lcm:machine|register_16_bit:reg_B|reg[1]                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.391      ;
+; 0.239 ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[14]                                               ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[14]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.391      ;
+; 0.240 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[28]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[30]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.392      ;
+; 0.241 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[22]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[24]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.393      ;
+; 0.241 ; top_gcd_lcm:machine|storing_division:div_2|register_32_bit:reg_A|reg[18]                        ; top_gcd_lcm:machine|storing_division:div_2|register_32_bit:reg_A|reg[20]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.393      ;
+; 0.242 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[17]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[19]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.394      ;
+; 0.243 ; b[0]                                                                                            ; top_gcd_lcm:machine|register_16_bit:reg_B|reg[0]                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.395      ;
+; 0.243 ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[6]                         ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[8]                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.395      ;
+; 0.243 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[21]                        ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[23]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.395      ;
+; 0.244 ; top_gcd_lcm:machine|gcd:GCD_2|two_way_counter_4_bit:counter|count_temp[3]                       ; top_gcd_lcm:machine|gcd:GCD_2|two_way_counter_4_bit:counter|count_temp[3]                       ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.396      ;
+; 0.244 ; top_gcd_lcm:machine|storing_division:div_3|register_32_bit:reg_A|reg[14]                        ; top_gcd_lcm:machine|storing_division:div_3|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[14] ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.396      ;
+; 0.244 ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[13] ; top_gcd_lcm:machine|storing_division:div_2|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[15] ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.396      ;
+; 0.245 ; b[11]                                                                                           ; top_gcd_lcm:machine|register_16_bit:reg_B|reg[11]                                               ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.397      ;
+; 0.245 ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[1]                                                    ; gcdlcm_uart_tx:uart_tx|r_OVERSAMPLE_COUNT[2]                                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.397      ;
+; 0.247 ; a[5]                                                                                            ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[5]                                                ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.399      ;
+; 0.247 ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[1]                                                ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[1]                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.399      ;
+; 0.247 ; top_gcd_lcm:machine|register_16_bit:reg_A|reg[15]                                               ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[15]                        ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.399      ;
+; 0.247 ; top_gcd_lcm:machine|storing_division:div_1|register_32_bit:reg_A|reg[7]                         ; top_gcd_lcm:machine|storing_division:div_1|srl_Lshift_register_16_bit:shift_reg_D|shift_reg[7]  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.399      ;
+; 0.248 ; tx_start_pending                                                                                ; tx_was_busy                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.400      ;
+; 0.251 ; tx_count[0]                                                                                     ; tx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.403      ;
+; 0.253 ; tx_count[0]                                                                                     ; tx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.405      ;
+; 0.254 ; rx_count[0]                                                                                     ; rx_count[2]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.406      ;
+; 0.256 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_1                                   ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.408      ;
+; 0.257 ; top_gcd_lcm:machine|gcd:GCD_1|two_way_counter_4_bit:counter|count_temp[3]                       ; top_gcd_lcm:machine|gcd:GCD_1|two_way_counter_4_bit:counter|count_temp[3]                       ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.409      ;
+; 0.257 ; start_top                                                                                       ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.IDLE                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.409      ;
+; 0.259 ; tx_data[7]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[8]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.411      ;
+; 0.260 ; tx_data[6]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[7]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.412      ;
+; 0.260 ; gcdlcm_uart_tx:uart_tx|s_STOP_BIT_WAIT                                                          ; gcdlcm_uart_tx:uart_tx|s_TRANSMITTING_FLAG                                                      ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.412      ;
+; 0.261 ; tx_data[3]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[4]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.413      ;
+; 0.262 ; tx_data[2]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[3]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.414      ;
+; 0.262 ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.PHASE_2                                   ; top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state.FINISH                                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.414      ;
+; 0.263 ; top_gcd_lcm:machine|gcd:GCD_3|two_way_counter_4_bit:counter|count_temp[2]                       ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[10]                    ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.415      ;
+; 0.263 ; tx_data[1]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[2]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.415      ;
+; 0.263 ; tx_data[4]                                                                                      ; gcdlcm_uart_tx:uart_tx|r_DATA_BUFFER[5]                                                         ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.415      ;
+; 0.266 ; rx_count[2]                                                                                     ; rx_count[1]                                                                                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.418      ;
+; 0.268 ; top_gcd_lcm:machine|gcd:GCD_3|two_way_counter_4_bit:counter|count_temp[2]                       ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[6]                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.420      ;
+; 0.268 ; top_gcd_lcm:machine|gcd:GCD_3|two_way_counter_4_bit:counter|count_temp[2]                       ; top_gcd_lcm:machine|gcd:GCD_3|prl_Lshift_register_16_bit:reg_D|shift_reg[2]                     ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.420      ;
+; 0.272 ; top_gcd_lcm:machine|storing_division:div_2|fsm_storing_division:FSM|current_state               ; top_gcd_lcm:machine|storing_division:div_2|counter_4_bit:counter|count_temp[1]                  ; CLOCK        ; CLOCK       ; 0.000        ; 0.000      ; 0.424      ;
++-------+-------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'CLOCK'                                                                                ;
++-------+--------------+----------------+------------------+-------+------------+----------------------------------------+
+; Slack ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                 ;
++-------+--------------+----------------+------------------+-------+------------+----------------------------------------+
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[0]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[0]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[10]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[10]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[11]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[11]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[12]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[12]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[13]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[13]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[14]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[14]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[15]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[15]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[1]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[1]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[2]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[2]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[3]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[3]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[4]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[4]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[5]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[5]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[6]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[6]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[7]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[7]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[8]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[8]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; a[9]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; a[9]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[0]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[0]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[10]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[10]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[11]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[11]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[12]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[12]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[13]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[13]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[14]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[14]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[15]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[15]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[1]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[1]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[2]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[2]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[3]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[3]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[4]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[4]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[5]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[5]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[6]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[6]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[7]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[7]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[8]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[8]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; b[9]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; b[9]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[0]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[0]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[10]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[10]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[11]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[11]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[12]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[12]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[13]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[13]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[14]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[14]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[15]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[15]                                  ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[1]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[1]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[2]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[2]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[3]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[3]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[4]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[4]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[5]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[5]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[6]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[6]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[7]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[7]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[8]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[8]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; c[9]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; c[9]                                   ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[10] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[10] ;
+; 9.000 ; 10.000       ; 1.000          ; High Pulse Width ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[12] ;
+; 9.000 ; 10.000       ; 1.000          ; Low Pulse Width  ; CLOCK ; Rise       ; gcdlcm_uart_rx:uart_rx|active_baud[12] ;
++-------+--------------+----------------+------------------+-------+------------+----------------------------------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; BAUD_SEL[*]  ; CLOCK      ; 0.741 ; 0.741 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[0] ; CLOCK      ; 0.452 ; 0.452 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[1] ; CLOCK      ; 0.741 ; 0.741 ; Rise       ; CLOCK           ;
+; RESET        ; CLOCK      ; 3.996 ; 3.996 ; Rise       ; CLOCK           ;
+; RX           ; CLOCK      ; 2.130 ; 2.130 ; Rise       ; CLOCK           ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; BAUD_SEL[*]  ; CLOCK      ; 0.487  ; 0.487  ; Rise       ; CLOCK           ;
+;  BAUD_SEL[0] ; CLOCK      ; 0.487  ; 0.487  ; Rise       ; CLOCK           ;
+;  BAUD_SEL[1] ; CLOCK      ; 0.212  ; 0.212  ; Rise       ; CLOCK           ;
+; RESET        ; CLOCK      ; -2.051 ; -2.051 ; Rise       ; CLOCK           ;
+; RX           ; CLOCK      ; -2.010 ; -2.010 ; Rise       ; CLOCK           ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; CLK_OUT   ; CLOCK      ; 3.053 ; 3.053 ; Rise       ; CLOCK           ;
+; IDLE      ; CLOCK      ; 4.485 ; 4.485 ; Rise       ; CLOCK           ;
+; RX_BUSY   ; CLOCK      ; 4.342 ; 4.342 ; Rise       ; CLOCK           ;
+; TOP_BUSY  ; CLOCK      ; 5.010 ; 5.010 ; Rise       ; CLOCK           ;
+; TX        ; CLOCK      ; 4.448 ; 4.448 ; Rise       ; CLOCK           ;
+; TX_BUSY   ; CLOCK      ; 4.234 ; 4.234 ; Rise       ; CLOCK           ;
+; CLK_OUT   ; CLOCK      ; 3.053 ; 3.053 ; Fall       ; CLOCK           ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; CLK_OUT   ; CLOCK      ; 3.053 ; 3.053 ; Rise       ; CLOCK           ;
+; IDLE      ; CLOCK      ; 4.485 ; 4.485 ; Rise       ; CLOCK           ;
+; RX_BUSY   ; CLOCK      ; 4.342 ; 4.342 ; Rise       ; CLOCK           ;
+; TOP_BUSY  ; CLOCK      ; 4.957 ; 4.957 ; Rise       ; CLOCK           ;
+; TX        ; CLOCK      ; 4.448 ; 4.448 ; Rise       ; CLOCK           ;
+; TX_BUSY   ; CLOCK      ; 4.234 ; 4.234 ; Rise       ; CLOCK           ;
+; CLK_OUT   ; CLOCK      ; 3.053 ; 3.053 ; Fall       ; CLOCK           ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------+
+; Propagation Delay                                   ;
++-------------+-------------+-------+----+----+-------+
+; Input Port  ; Output Port ; RR    ; RF ; FR ; FF    ;
++-------------+-------------+-------+----+----+-------+
+; BAUD_SEL[0] ; SEL_OUT[0]  ; 3.038 ;    ;    ; 3.038 ;
+; BAUD_SEL[1] ; SEL_OUT[1]  ; 3.034 ;    ;    ; 3.034 ;
++-------------+-------------+-------+----+----+-------+
+
+
++-----------------------------------------------------+
+; Minimum Propagation Delay                           ;
++-------------+-------------+-------+----+----+-------+
+; Input Port  ; Output Port ; RR    ; RF ; FR ; FF    ;
++-------------+-------------+-------+----+----+-------+
+; BAUD_SEL[0] ; SEL_OUT[0]  ; 3.038 ;    ;    ; 3.038 ;
+; BAUD_SEL[1] ; SEL_OUT[1]  ; 3.034 ;    ;    ; 3.034 ;
++-------------+-------------+-------+----+----+-------+
+
+
++-----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                         ;
++------------------+-------+-------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+-------+----------+---------+---------------------+
+; Worst-case Slack ; 3.394 ; 0.215 ; N/A      ; N/A     ; 8.889               ;
+;  CLOCK           ; 3.394 ; 0.215 ; N/A      ; N/A     ; 8.889               ;
+; Design-wide TNS  ; 0.0   ; 0.0   ; 0.0      ; 0.0     ; 0.0                 ;
+;  CLOCK           ; 0.000 ; 0.000 ; N/A      ; N/A     ; 0.000               ;
++------------------+-------+-------+----------+---------+---------------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; BAUD_SEL[*]  ; CLOCK      ; 3.212 ; 3.212 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[0] ; CLOCK      ; 2.377 ; 2.377 ; Rise       ; CLOCK           ;
+;  BAUD_SEL[1] ; CLOCK      ; 3.212 ; 3.212 ; Rise       ; CLOCK           ;
+; RESET        ; CLOCK      ; 9.205 ; 9.205 ; Rise       ; CLOCK           ;
+; RX           ; CLOCK      ; 4.591 ; 4.591 ; Rise       ; CLOCK           ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; BAUD_SEL[*]  ; CLOCK      ; 0.487  ; 0.487  ; Rise       ; CLOCK           ;
+;  BAUD_SEL[0] ; CLOCK      ; 0.487  ; 0.487  ; Rise       ; CLOCK           ;
+;  BAUD_SEL[1] ; CLOCK      ; 0.212  ; 0.212  ; Rise       ; CLOCK           ;
+; RESET        ; CLOCK      ; -2.051 ; -2.051 ; Rise       ; CLOCK           ;
+; RX           ; CLOCK      ; -2.010 ; -2.010 ; Rise       ; CLOCK           ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; CLK_OUT   ; CLOCK      ; 6.380  ; 6.380  ; Rise       ; CLOCK           ;
+; IDLE      ; CLOCK      ; 8.867  ; 8.867  ; Rise       ; CLOCK           ;
+; RX_BUSY   ; CLOCK      ; 8.541  ; 8.541  ; Rise       ; CLOCK           ;
+; TOP_BUSY  ; CLOCK      ; 10.230 ; 10.230 ; Rise       ; CLOCK           ;
+; TX        ; CLOCK      ; 8.585  ; 8.585  ; Rise       ; CLOCK           ;
+; TX_BUSY   ; CLOCK      ; 8.201  ; 8.201  ; Rise       ; CLOCK           ;
+; CLK_OUT   ; CLOCK      ; 6.380  ; 6.380  ; Fall       ; CLOCK           ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; CLK_OUT   ; CLOCK      ; 3.053 ; 3.053 ; Rise       ; CLOCK           ;
+; IDLE      ; CLOCK      ; 4.485 ; 4.485 ; Rise       ; CLOCK           ;
+; RX_BUSY   ; CLOCK      ; 4.342 ; 4.342 ; Rise       ; CLOCK           ;
+; TOP_BUSY  ; CLOCK      ; 4.957 ; 4.957 ; Rise       ; CLOCK           ;
+; TX        ; CLOCK      ; 4.448 ; 4.448 ; Rise       ; CLOCK           ;
+; TX_BUSY   ; CLOCK      ; 4.234 ; 4.234 ; Rise       ; CLOCK           ;
+; CLK_OUT   ; CLOCK      ; 3.053 ; 3.053 ; Fall       ; CLOCK           ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------+
+; Progagation Delay                                   ;
++-------------+-------------+-------+----+----+-------+
+; Input Port  ; Output Port ; RR    ; RF ; FR ; FF    ;
++-------------+-------------+-------+----+----+-------+
+; BAUD_SEL[0] ; SEL_OUT[0]  ; 6.375 ;    ;    ; 6.375 ;
+; BAUD_SEL[1] ; SEL_OUT[1]  ; 6.363 ;    ;    ; 6.363 ;
++-------------+-------------+-------+----+----+-------+
+
+
++-----------------------------------------------------+
+; Minimum Progagation Delay                           ;
++-------------+-------------+-------+----+----+-------+
+; Input Port  ; Output Port ; RR    ; RF ; FR ; FF    ;
++-------------+-------------+-------+----+----+-------+
+; BAUD_SEL[0] ; SEL_OUT[0]  ; 3.038 ;    ;    ; 3.038 ;
+; BAUD_SEL[1] ; SEL_OUT[1]  ; 3.034 ;    ;    ; 3.034 ;
++-------------+-------------+-------+----+----+-------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLOCK      ; CLOCK    ; 656973   ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLOCK      ; CLOCK    ; 656973   ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 5     ; 5    ;
+; Unconstrained Input Port Paths  ; 95    ; 95   ;
+; Unconstrained Output Ports      ; 8     ; 8    ;
+; Unconstrained Output Port Paths ; 9     ; 9    ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Fri Dec 18 19:01:22 2026
+Info: Command: quartus_sta gcdlcm_main -c gcdlcm_main
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (332104): Reading SDC File: 'gcdlcm_main.sdc'
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Info (332146): Worst-case setup slack is 3.394
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     3.394         0.000 CLOCK 
+Info (332146): Worst-case hold slack is 0.445
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.445         0.000 CLOCK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 8.889
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     8.889         0.000 CLOCK 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info (332146): Worst-case setup slack is 15.506
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    15.506         0.000 CLOCK 
+Info (332146): Worst-case hold slack is 0.215
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.215         0.000 CLOCK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is 9.000
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     9.000         0.000 CLOCK 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4566 megabytes
+    Info: Processing ended: Fri Dec 18 19:01:23 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

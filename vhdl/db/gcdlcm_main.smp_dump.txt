@@ -1,0 +1,14 @@
+
+State Machine - |gcdlcm_main|state
+Name state.TRANSMIT_STATE state.BUSY_STATE state.RECEIVE_STATE state.IDLE_STATE 
+state.IDLE_STATE 0 0 0 0 
+state.RECEIVE_STATE 0 0 1 1 
+state.BUSY_STATE 0 1 0 1 
+state.TRANSMIT_STATE 1 0 0 1 
+
+State Machine - |gcdlcm_main|top_gcd_lcm:machine|fsm_top_gcd_lcm:FSM|current_state
+Name current_state.FINISH current_state.PHASE_2 current_state.PHASE_1 current_state.IDLE 
+current_state.IDLE 0 0 0 0 
+current_state.PHASE_1 0 0 1 1 
+current_state.PHASE_2 0 1 0 1 
+current_state.FINISH 1 0 0 1 

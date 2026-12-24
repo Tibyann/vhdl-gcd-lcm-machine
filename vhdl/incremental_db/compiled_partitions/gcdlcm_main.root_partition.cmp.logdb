@@ -1,0 +1,6 @@
+v1
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top_gcd_lcm:machine|mult_16x32_bit:mult_3|lpm_mult:Mult0|mult_p8t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top_gcd_lcm:machine|mult_16x16_bit:mult_1|lpm_mult:Mult0|mult_l8t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top_gcd_lcm:machine|mult_16x16_bit:mult_2|lpm_mult:Mult0|mult_l8t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top_gcd_lcm:machine|mult_16x32_bit:mult_3|lpm_mult:Mult0|mult_p8t:auto_generated|mac_out4,
+PORT_SWAPPING,PORT_SWAP_TYPE_DSPMULT,top_gcd_lcm:machine|mult_16x32_bit:mult_3|lpm_mult:Mult0|mult_p8t:auto_generated|mac_mult1,

@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="gcdlcm_main">
+		<CBX_INST_ENTRY INSTANCE_NAME="|gcdlcm_main|top_gcd_lcm:machine|mult_16x16_bit:mult_1|lpm_mult:Mult0" CBX_FILE_NAME="mult_l8t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|gcdlcm_main|top_gcd_lcm:machine|mult_16x16_bit:mult_2|lpm_mult:Mult0" CBX_FILE_NAME="mult_l8t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|gcdlcm_main|top_gcd_lcm:machine|mult_16x32_bit:mult_3|lpm_mult:Mult0" CBX_FILE_NAME="mult_p8t.tdf"/>
+	</PROJECT>
+</LOG_ROOT>
